@@ -1,0 +1,7 @@
+{
+  "shots": [
+    { "file": "1-board.jpg", "view": "Deal board at 1440x900 desktop Chrome: all 23 checked deals ranked by discount, verdict badges, search and filters" },
+    { "file": "2-filtered.jpg", "view": "Electronics category filter applied via #category=Electronics deep link, mixed verdicts visible" },
+    { "file": "3-phone.jpg", "view": "Phone layout at 390x844: single-column cards, filters reachable" }
+  ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeckPrice — Real Black Friday &amp; Cyber Monday Deals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">DP</div>
+    <div>
+      <h1>DeckPrice</h1>
+      <p class="tagline">Black Friday &amp; Cyber Monday deals our agent found and price-checked itself</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="controls">
+  <input id="q" type="search" placeholder="Search products…" aria-label="Search products">
+  <div class="filter-row">
+    <select id="f-category" aria-label="Filter by category"><option value="">All categories</option></select>
+    <select id="f-store" aria-label="Filter by store"><option value="">All stores</option></select>
+    <select id="f-discount" aria-label="Filter by discount">
+      <option value="">Any discount</option>
+      <option value="60">60% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="25">25% off or more</option>
+      <option value="10">10% off or more</option>
+    </select>
+    <select id="f-verdict" aria-label="Filter by verdict">
+      <option value="">All verdicts</option>
+      <option value="blazing">Blazing deals</option>
+      <option value="strong">Strong deals</option>
+      <option value="solid">Solid deals</option>
+    </select>
+    <button id="clear" type="button">Reset</button>
+  </div>
+</section>
+
+<main id="board" class="board"></main>
+<p id="empty" class="empty hidden">No deals match those filters.</p>
+
+<footer class="foot">
+  <p>Prices checked <span id="checked-at"></span> (UTC) · every deal verified by our agent against its store or a deals source that names the store · the “really a deal?” signal on each card explains the evidence behind it.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
