@@ -338,16 +338,16 @@ export const deals = [
  {
   "id": "20426163",
   "product": "Nature Made Vitamin E 180 mg Softgels, 300-Count",
-  "store": "eBay",
-  "link": "https://www.ebay.com/itm/117405459392",
+  "store": "Amazon",
+  "link": "https://slickdeals.net/f/20426163",
   "source": "https://slickdeals.net/f/20426163",
-  "sale": "12",
+  "sale": "12.16",
   "usual": "30",
   "pct": 60,
   "category": "Beauty & Health",
   "checked_at": "2026-11-28T21:45:00Z",
   "verdict": "blazing",
   "verdict_label": "Blazing Deal",
-  "evidence": "60% off the usual $30 at eBay; price read by our agent on Slickdeals, checked 2026-11-28 UTC"
+  "evidence": "60% off the usual $30 at Amazon (Subscribe & Save); price read by our agent on Slickdeals, checked 2026-11-28 UTC"
  }
 ];
